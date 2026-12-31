@@ -1,0 +1,1176 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="light">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="description" content="Official Privacy Policy for ImgSizing by Dealysoft — 100% on-device image resizing, compression, conversion, editing, and metadata tools." />
+  <meta name="theme-color" content="#E7102C" />
+  <title>Privacy Policy — ImgSizing by Dealysoft</title>
+  <style>
+    /* =========================================================================
+       ImgSizing Brand Tokens (synced with Theme.kt & Color.kt)
+       ========================================================================= */
+    :root {
+      --brand-primary: #E7102C;
+      --brand-dark: #CC001E;
+      --brand-secondary: #FF4D66;
+      --brand-light: #FFECEF;
+      --brand-banner-bg: #FFF0F2;
+      --brand-banner-border: #FFCCD3;
+
+      --hero-start: #FF2B4A;
+      --hero-mid: #E7102C;
+      --hero-end: #990016;
+      --hero-glow: #FF6B81;
+
+      --bg: #F6F7FA;
+      --surface: #FFFFFF;
+      --surface-variant: #F1F2F7;
+      --text: #1A1B25;
+      --text-secondary: #5E6273;
+      --text-muted: #838695;
+      --border: #E3E6EF;
+
+      --success: #1AB873;
+      --success-bg: #E6F8EF;
+      --success-ink: #0C6B42;
+
+      --radius-lg: 24px;
+      --radius-md: 16px;
+      --radius-sm: 12px;
+      --radius-pill: 999px;
+
+      --max-w: 1120px;
+      --font: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif;
+    }
+
+    @media (prefers-color-scheme: dark) {
+      :root:not([data-theme="light"]) {
+        --brand-light: #3A121A;
+        --brand-banner-bg: #281318;
+        --brand-banner-border: #521E29;
+
+        --bg: #111217;
+        --surface: #1B1C23;
+        --surface-variant: #252630;
+        --text: #F5F5FA;
+        --text-secondary: #C2C5D4;
+        --text-muted: #A2A5B5;
+        --border: #2F323F;
+
+        --success-bg: #113827;
+        --success-ink: #5BE3A4;
+      }
+    }
+
+    html[data-theme="dark"] {
+      --brand-light: #3A121A;
+      --brand-banner-bg: #281318;
+      --brand-banner-border: #521E29;
+
+      --bg: #111217;
+      --surface: #1B1C23;
+      --surface-variant: #252630;
+      --text: #F5F5FA;
+      --text-secondary: #C2C5D4;
+      --text-muted: #A2A5B5;
+      --border: #2F323F;
+
+      --success-bg: #113827;
+      --success-ink: #5BE3A4;
+    }
+
+    *, *::before, *::after {
+      box-sizing: border-box;
+    }
+
+    html {
+      scroll-behavior: smooth;
+      -webkit-font-smoothing: antialiased;
+      text-rendering: optimizeLegibility;
+    }
+
+    body {
+      margin: 0;
+      font-family: var(--font);
+      background-color: var(--bg);
+      color: var(--text);
+      line-height: 1.65;
+      transition: background-color 0.2s ease, color 0.2s ease;
+    }
+
+    a {
+      color: var(--brand-primary);
+      text-decoration: none;
+    }
+
+    a:hover {
+      color: var(--brand-dark);
+      text-decoration: underline;
+    }
+
+    /* =========================================================================
+       Top Header Bar
+       ========================================================================= */
+    .topbar {
+      position: sticky;
+      top: 0;
+      z-index: 40;
+      background: color-mix(in srgb, var(--surface) 90%, transparent);
+      backdrop-filter: blur(14px);
+      -webkit-backdrop-filter: blur(14px);
+      border-bottom: 1px solid var(--border);
+    }
+
+    .topbar-inner {
+      max-width: var(--max-w);
+      margin: 0 auto;
+      padding: 12px 20px;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 16px;
+    }
+
+    .brand {
+      display: flex;
+      align-items: center;
+      gap: 12px;
+      color: var(--text);
+      text-decoration: none;
+    }
+
+    .brand:hover {
+      text-decoration: none;
+      color: var(--text);
+    }
+
+    .brand-icon {
+      width: 38px;
+      height: 38px;
+      border-radius: 11px;
+      background: linear-gradient(135deg, var(--hero-start), var(--hero-mid), var(--hero-end));
+      display: grid;
+      place-items: center;
+      flex-shrink: 0;
+    }
+
+    .brand-text {
+      display: flex;
+      flex-direction: column;
+      line-height: 1.15;
+    }
+
+    .brand-name {
+      font-size: 1.05rem;
+      font-weight: 800;
+      letter-spacing: -0.02em;
+    }
+
+    .brand-sub {
+      font-size: 0.72rem;
+      color: var(--text-muted);
+      font-weight: 500;
+    }
+
+    .topbar-actions {
+      display: flex;
+      align-items: center;
+      gap: 8px;
+    }
+
+    .icon-btn {
+      appearance: none;
+      border: 1px solid var(--border);
+      background: var(--surface-variant);
+      color: var(--text);
+      border-radius: var(--radius-pill);
+      height: 38px;
+      padding: 0 14px;
+      font-size: 0.82rem;
+      font-weight: 600;
+      font-family: inherit;
+      display: inline-flex;
+      align-items: center;
+      gap: 6px;
+      cursor: pointer;
+      transition: background-color 0.15s ease, border-color 0.15s ease, color 0.15s ease;
+    }
+
+    .icon-btn:hover {
+      border-color: var(--brand-primary);
+      color: var(--brand-primary);
+    }
+
+    /* =========================================================================
+       Page Container & Hero Banner (Matches StudioHeroCard.kt)
+       ========================================================================= */
+    .container {
+      max-width: var(--max-w);
+      margin: 0 auto;
+      padding: 24px 20px 64px;
+    }
+
+    .hero {
+      position: relative;
+      overflow: hidden;
+      border-radius: var(--radius-lg);
+      padding: 36px 32px;
+      color: #FFFFFF;
+      border: 1px solid rgba(255, 255, 255, 0.28);
+      background:
+        radial-gradient(circle at 90% 10%, rgba(255, 107, 129, 0.46) 0%, rgba(255, 43, 74, 0.16) 42%, transparent 72%),
+        radial-gradient(circle at 8% 98%, rgba(153, 0, 22, 0.55) 0%, transparent 65%),
+        linear-gradient(135deg, var(--hero-start) 0%, var(--hero-mid) 50%, var(--hero-end) 100%);
+    }
+
+    .hero-top {
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      justify-content: space-between;
+      gap: 12px;
+      margin-bottom: 20px;
+    }
+
+    .pill {
+      display: inline-flex;
+      align-items: center;
+      gap: 7px;
+      padding: 5px 12px;
+      border-radius: var(--radius-pill);
+      font-size: 0.7rem;
+      font-weight: 700;
+      letter-spacing: 0.06em;
+      text-transform: uppercase;
+      background: rgba(255, 255, 255, 0.18);
+      border: 1px solid rgba(255, 255, 255, 0.34);
+      color: #FFFFFF;
+    }
+
+    .pill-dot {
+      width: 6px;
+      height: 6px;
+      border-radius: 50%;
+      background: #FFFFFF;
+    }
+
+    .pill-dark {
+      background: rgba(0, 0, 0, 0.18);
+      border-color: rgba(255, 255, 255, 0.22);
+    }
+
+    .hero-grid {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 24px;
+    }
+
+    .hero h1 {
+      margin: 0 0 10px;
+      font-size: clamp(1.9rem, 3.6vw, 2.75rem);
+      font-weight: 800;
+      line-height: 1.12;
+      letter-spacing: -0.03em;
+    }
+
+    .hero-desc {
+      margin: 0;
+      max-width: 640px;
+      font-size: 1rem;
+      color: rgba(255, 255, 255, 0.92);
+    }
+
+    .hero-badge-box {
+      width: 72px;
+      height: 72px;
+      border-radius: 20px;
+      background: rgba(255, 255, 255, 0.16);
+      border: 1px solid rgba(255, 255, 255, 0.32);
+      display: grid;
+      place-items: center;
+      flex-shrink: 0;
+    }
+
+    .hero-stats {
+      margin-top: 26px;
+      display: grid;
+      grid-template-columns: repeat(4, minmax(0, 1fr));
+      gap: 10px;
+    }
+
+    .stat-card {
+      background: rgba(255, 255, 255, 0.14);
+      border: 1px solid rgba(255, 255, 255, 0.25);
+      border-radius: 14px;
+      padding: 12px 14px;
+    }
+
+    .stat-value {
+      font-size: 1.1rem;
+      font-weight: 800;
+      font-variant-numeric: tabular-nums;
+      letter-spacing: -0.01em;
+    }
+
+    .stat-label {
+      font-size: 0.75rem;
+      color: rgba(255, 255, 255, 0.88);
+      font-weight: 500;
+    }
+
+    /* =========================================================================
+       Layout Grid (Sticky TOC + Content Cards)
+       ========================================================================= */
+    .layout {
+      margin-top: 28px;
+      display: grid;
+      grid-template-columns: 270px minmax(0, 1fr);
+      gap: 24px;
+      align-items: start;
+    }
+
+    .toc {
+      position: sticky;
+      top: 84px;
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: var(--radius-md);
+      padding: 18px;
+    }
+
+    .toc-title {
+      font-size: 0.72rem;
+      font-weight: 700;
+      letter-spacing: 0.08em;
+      text-transform: uppercase;
+      color: var(--text-muted);
+      margin: 0 0 12px;
+      padding-left: 10px;
+    }
+
+    .toc-list {
+      list-style: none;
+      margin: 0;
+      padding: 0;
+      display: flex;
+      flex-direction: column;
+      gap: 2px;
+    }
+
+    .toc-link {
+      display: block;
+      padding: 7px 10px;
+      border-radius: 10px;
+      font-size: 0.85rem;
+      font-weight: 500;
+      color: var(--text-secondary);
+      transition: background-color 0.15s ease, color 0.15s ease;
+    }
+
+    .toc-link:hover,
+    .toc-link.active {
+      background: var(--brand-light);
+      color: var(--brand-primary);
+      text-decoration: none;
+      font-weight: 600;
+    }
+
+    .toc-meta {
+      margin-top: 16px;
+      padding-top: 14px;
+      border-top: 1px solid var(--border);
+      font-size: 0.76rem;
+      color: var(--text-muted);
+      display: grid;
+      gap: 6px;
+    }
+
+    .toc-meta strong {
+      color: var(--text);
+      font-weight: 600;
+    }
+
+    /* =========================================================================
+       Content Cards & Sections
+       ========================================================================= */
+    .content {
+      display: flex;
+      flex-direction: column;
+      gap: 16px;
+      min-width: 0;
+    }
+
+    .summary-banner {
+      background: var(--brand-banner-bg);
+      border: 1px solid var(--brand-banner-border);
+      border-radius: var(--radius-md);
+      padding: 18px 20px;
+      display: flex;
+      align-items: flex-start;
+      gap: 14px;
+    }
+
+    .summary-icon {
+      width: 40px;
+      height: 40px;
+      border-radius: 12px;
+      background: var(--brand-primary);
+      color: #FFFFFF;
+      display: grid;
+      place-items: center;
+      flex-shrink: 0;
+    }
+
+    .summary-banner h2 {
+      margin: 0 0 4px;
+      font-size: 1rem;
+      font-weight: 700;
+      color: var(--brand-dark);
+    }
+
+    html[data-theme="dark"] .summary-banner h2 {
+      color: #FF7A8C;
+    }
+
+    @media (prefers-color-scheme: dark) {
+      :root:not([data-theme="light"]) .summary-banner h2 {
+        color: #FF7A8C;
+      }
+    }
+
+    .summary-banner p {
+      margin: 0;
+      font-size: 0.92rem;
+      color: var(--text-secondary);
+    }
+
+    .card {
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: var(--radius-md);
+      padding: 24px 26px;
+      scroll-margin-top: 86px;
+    }
+
+    .section-head {
+      display: flex;
+      align-items: center;
+      gap: 12px;
+      margin-bottom: 14px;
+    }
+
+    .section-num {
+      width: 30px;
+      height: 30px;
+      border-radius: 9px;
+      background: var(--brand-light);
+      color: var(--brand-primary);
+      font-size: 0.82rem;
+      font-weight: 800;
+      display: grid;
+      place-items: center;
+      flex-shrink: 0;
+      font-variant-numeric: tabular-nums;
+    }
+
+    .card h2 {
+      margin: 0;
+      font-size: 1.2rem;
+      font-weight: 700;
+      letter-spacing: -0.015em;
+    }
+
+    .card p {
+      margin: 0 0 12px;
+      font-size: 0.95rem;
+      color: var(--text-secondary);
+    }
+
+    .card p:last-child {
+      margin-bottom: 0;
+    }
+
+    .card ul {
+      margin: 8px 0 12px;
+      padding-left: 20px;
+      color: var(--text-secondary);
+      font-size: 0.94rem;
+    }
+
+    .card li {
+      margin-bottom: 8px;
+    }
+
+    .card li:last-child {
+      margin-bottom: 0;
+    }
+
+    .card li strong {
+      color: var(--text);
+    }
+
+    /* Data Safety Table */
+    .table-wrap {
+      overflow-x: auto;
+      margin-top: 12px;
+      border: 1px solid var(--border);
+      border-radius: var(--radius-sm);
+    }
+
+    table {
+      width: 100%;
+      border-collapse: collapse;
+      font-size: 0.88rem;
+      text-align: left;
+    }
+
+    thead {
+      background: var(--surface-variant);
+    }
+
+    th, td {
+      padding: 12px 14px;
+      border-bottom: 1px solid var(--border);
+      vertical-align: top;
+    }
+
+    tbody tr:last-child td {
+      border-bottom: none;
+    }
+
+    th {
+      font-size: 0.76rem;
+      font-weight: 700;
+      text-transform: uppercase;
+      letter-spacing: 0.05em;
+      color: var(--text-muted);
+    }
+
+    .status-badge {
+      display: inline-flex;
+      align-items: center;
+      gap: 5px;
+      padding: 3px 10px;
+      border-radius: var(--radius-pill);
+      font-size: 0.74rem;
+      font-weight: 700;
+      background: var(--success-bg);
+      color: var(--success-ink);
+      white-space: nowrap;
+    }
+
+    .status-badge::before {
+      content: "";
+      width: 6px;
+      height: 6px;
+      border-radius: 50%;
+      background: var(--success);
+    }
+
+    /* Key-value pill grid inside cards */
+    .info-grid {
+      margin-top: 14px;
+      display: grid;
+      grid-template-columns: repeat(2, minmax(0, 1fr));
+      gap: 10px;
+    }
+
+    .info-tile {
+      background: var(--surface-variant);
+      border: 1px solid var(--border);
+      border-radius: var(--radius-sm);
+      padding: 12px 14px;
+    }
+
+    .info-tile-label {
+      font-size: 0.73rem;
+      font-weight: 700;
+      text-transform: uppercase;
+      letter-spacing: 0.05em;
+      color: var(--text-muted);
+      margin-bottom: 3px;
+    }
+
+    .info-tile-value {
+      font-size: 0.9rem;
+      font-weight: 600;
+      color: var(--text);
+      word-break: break-word;
+    }
+
+    /* Contact card */
+    .contact-box {
+      margin-top: 14px;
+      background: var(--surface-variant);
+      border: 1px solid var(--border);
+      border-radius: var(--radius-sm);
+      padding: 18px;
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      justify-content: space-between;
+      gap: 16px;
+    }
+
+    .cta-btn {
+      display: inline-flex;
+      align-items: center;
+      gap: 8px;
+      padding: 11px 20px;
+      border-radius: 12px;
+      background: linear-gradient(135deg, var(--hero-start), var(--hero-mid), var(--hero-end));
+      color: #FFFFFF;
+      font-weight: 700;
+      font-size: 0.9rem;
+      text-decoration: none;
+      transition: opacity 0.15s ease, transform 0.15s ease;
+    }
+
+    .cta-btn:hover {
+      color: #FFFFFF;
+      text-decoration: none;
+      opacity: 0.92;
+      transform: translateY(-1px);
+    }
+
+    code {
+      font-family: ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace;
+      font-size: 0.84em;
+      background: var(--surface-variant);
+      border: 1px solid var(--border);
+      padding: 1px 6px;
+      border-radius: 6px;
+      color: var(--text);
+    }
+
+    /* Footer */
+    footer {
+      margin-top: 40px;
+      padding-top: 24px;
+      border-top: 1px solid var(--border);
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      justify-content: space-between;
+      gap: 12px;
+      font-size: 0.83rem;
+      color: var(--text-muted);
+    }
+
+    footer strong {
+      color: var(--text);
+    }
+
+    /* =========================================================================
+       Responsive Rules
+       ========================================================================= */
+    @media (max-width: 900px) {
+      .layout {
+        grid-template-columns: 1fr;
+      }
+
+      .toc {
+        position: static;
+      }
+
+      .toc-list {
+        flex-direction: row;
+        flex-wrap: wrap;
+        gap: 6px;
+      }
+
+      .toc-link {
+        background: var(--surface-variant);
+        font-size: 0.78rem;
+        padding: 6px 10px;
+      }
+
+      .hero-stats {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+      }
+    }
+
+    @media (max-width: 600px) {
+      .container {
+        padding: 16px 14px 48px;
+      }
+
+      .hero {
+        padding: 26px 20px;
+        border-radius: 20px;
+      }
+
+      .hero-badge-box {
+        display: none;
+      }
+
+      .card {
+        padding: 20px 18px;
+      }
+
+      .info-grid {
+        grid-template-columns: 1fr;
+      }
+
+      .btn-label {
+        display: none;
+      }
+
+      .icon-btn {
+        padding: 0 11px;
+      }
+    }
+
+    /* Print Styling */
+    @media print {
+      .topbar, .toc, .cta-btn {
+        display: none !important;
+      }
+      body {
+        background: #FFFFFF !important;
+        color: #111111 !important;
+      }
+      .layout {
+        grid-template-columns: 1fr;
+      }
+      .hero {
+        -webkit-print-color-adjust: exact;
+        print-color-adjust: exact;
+      }
+      .card {
+        break-inside: avoid;
+        border-color: #CCCCCC !important;
+      }
+    }
+  </style>
+</head>
+<body>
+
+  <!-- Top Header -->
+  <header class="topbar">
+    <div class="topbar-inner">
+      <a class="brand" href="#top">
+        <div class="brand-icon" aria-hidden="true">
+          <svg width="22" height="22" viewBox="0 0 24 24" fill="none">
+            <path d="M6 2V16C6 17.1046 6.89543 18 8 18H22" stroke="white" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/>
+            <path d="M2 6H16C17.1046 6 18 6.89543 18 8V22" stroke="white" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/>
+            <rect x="9.5" y="9.5" width="5" height="5" rx="1.2" fill="white"/>
+          </svg>
+        </div>
+        <div class="brand-text">
+          <span class="brand-name">ImgSizing</span>
+          <span class="brand-sub">by Dealysoft</span>
+        </div>
+      </a>
+
+      <div class="topbar-actions">
+        <button class="icon-btn" id="themeToggle" type="button" aria-label="Toggle light or dark theme">
+          <svg id="themeIcon" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"></svg>
+          <span class="btn-label" id="themeLabel">Dark</span>
+        </button>
+        <button class="icon-btn" type="button" onclick="window.print()" aria-label="Print privacy policy">
+          <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+            <polyline points="6 9 6 2 18 2 18 9"></polyline>
+            <path d="M6 18H4a2 2 0 0 1-2-2v-5a2 2 0 0 1 2-2h16a2 2 0 0 1 2 2v5a2 2 0 0 1-2 2h-2"></path>
+            <rect x="6" y="14" width="12" height="8"></rect>
+          </svg>
+          <span class="btn-label">Print</span>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <main class="container" id="top">
+
+    <!-- Hero Section -->
+    <section class="hero" aria-label="Privacy Policy Header">
+      <div class="hero-top">
+        <span class="pill">
+          <span class="pill-dot"></span>
+          Official Privacy Policy
+        </span>
+        <span class="pill pill-dark">
+          <svg width="11" height="11" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round">
+            <rect x="3" y="11" width="18" height="11" rx="2" ry="2"></rect>
+            <path d="M7 11V7a5 5 0 0 1 10 0v4"></path>
+          </svg>
+          100% On-Device
+        </span>
+      </div>
+
+      <div class="hero-grid">
+        <div>
+          <h1>Your photos never leave your device.</h1>
+          <p class="hero-desc">
+            This Privacy Policy explains how <strong>ImgSizing</strong> (developed by <strong>Dealysoft</strong>) handles data, storage, and permissions across its 110+ on-device image tools.
+          </p>
+        </div>
+        <div class="hero-badge-box" aria-hidden="true">
+          <svg width="36" height="36" viewBox="0 0 24 24" fill="none" stroke="white" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round">
+            <path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"></path>
+            <polyline points="9 12 11 14 15 10"></polyline>
+          </svg>
+        </div>
+      </div>
+
+      <div class="hero-stats">
+        <div class="stat-card">
+          <div class="stat-value">0 Uploads</div>
+          <div class="stat-label">Images processed locally</div>
+        </div>
+        <div class="stat-card">
+          <div class="stat-value">0 Accounts</div>
+          <div class="stat-label">No sign-in required</div>
+        </div>
+        <div class="stat-card">
+          <div class="stat-value">Zero Broad Perms</div>
+          <div class="stat-label">Uses Android Photo Picker</div>
+        </div>
+        <div class="stat-card">
+          <div class="stat-value">Dec 31, 2026</div>
+          <div class="stat-label">Effective date</div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Main Layout -->
+    <div class="layout">
+
+      <!-- Sidebar Table of Contents -->
+      <nav class="toc" aria-label="Table of Contents">
+        <p class="toc-title">On This Page</p>
+        <ul class="toc-list">
+          <li><a class="toc-link" href="#overview">1. Local Processing</a></li>
+          <li><a class="toc-link" href="#data-safety">2. Data Safety Summary</a></li>
+          <li><a class="toc-link" href="#local-storage">3. Local Storage</a></li>
+          <li><a class="toc-link" href="#permissions">4. Permissions &amp; Access</a></li>
+          <li><a class="toc-link" href="#external-actions">5. Sharing &amp; Links</a></li>
+          <li><a class="toc-link" href="#retention">6. Retention &amp; Control</a></li>
+          <li><a class="toc-link" href="#security">7. Security &amp; Guarantees</a></li>
+          <li><a class="toc-link" href="#children">8. Children's Privacy</a></li>
+          <li><a class="toc-link" href="#updates">9. Future Updates</a></li>
+          <li><a class="toc-link" href="#contact">10. Contact Dealysoft</a></li>
+        </ul>
+        <div class="toc-meta">
+          <div>App: <strong>ImgSizing</strong></div>
+          <div>Developer: <strong>Dealysoft</strong></div>
+          <div>Version: <strong>1.0.0 (Build 1)</strong></div>
+          <div>Package: <code>com.aistudio.imagestudio.mrvkpx</code></div>
+        </div>
+      </nav>
+
+      <!-- Policy Sections -->
+      <div class="content">
+
+        <div class="summary-banner">
+          <div class="summary-icon" aria-hidden="true">
+            <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round">
+              <path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"></path>
+            </svg>
+          </div>
+          <div>
+            <h2>Privacy-First Summary</h2>
+            <p>
+              ImgSizing does not collect, sell, rent, or transmit your personal information or images to external servers. All image resizing, compressing, converting, editing, passport photo layout, watermarking, EXIF stripping, duplicate finding, and Base64 tools execute directly on your Android device.
+            </p>
+          </div>
+        </div>
+
+        <!-- 1. Overview -->
+        <section class="card" id="overview">
+          <div class="section-head">
+            <span class="section-num">1</span>
+            <h2>Local &amp; On-Device Processing</h2>
+          </div>
+          <p>
+            <strong>ImgSizing</strong> is designed by <strong>Dealysoft</strong> as an offline-first image utility built with native Android APIs. Every operation performed inside the app—including pixel/dimension resizing, KB/MB compression, format conversion (JPG, PNG, WebP, BMP, HEIC, GIF, TIFF, and PDF), cropping, filtering, watermarking, EXIF/GPS metadata removal, color picking, SHA-256 duplicate comparison, and Base64 encoding/decoding—runs strictly on your device's local processor and memory.
+          </p>
+          <ul>
+            <li><strong>No Cloud Uploads:</strong> Selected photos, PDFs, watermarks, and generated outputs are never uploaded to Dealysoft servers or any third-party cloud processing service.</li>
+            <li><strong>No User Accounts:</strong> You can use every tool immediately without creating an account, signing in, or providing your name, phone number, or email address.</li>
+            <li><strong>No Tracking SDKs:</strong> The current release does not integrate third-party advertising networks or behavioral analytics SDKs.</li>
+          </ul>
+        </section>
+
+        <!-- 2. Data Safety Summary -->
+        <section class="card" id="data-safety">
+          <div class="section-head">
+            <span class="section-num">2</span>
+            <h2>Google Play Data Safety Summary</h2>
+          </div>
+          <p>
+            The table below provides a transparent overview of how ImgSizing handles common data categories in alignment with Google Play's Data Safety framework.
+          </p>
+          <div class="table-wrap">
+            <table>
+              <thead>
+                <tr>
+                  <th>Data Category</th>
+                  <th>Collected / Sent Off-Device?</th>
+                  <th>Details</th>
+                </tr>
+              </thead>
+              <tbody>
+                <tr>
+                  <td><strong>Photos &amp; Documents</strong></td>
+                  <td><span class="status-badge">Not Collected</span></td>
+                  <td>Opened locally via Photo Picker or SAF; never uploaded or stored in the app database.</td>
+                </tr>
+                <tr>
+                  <td><strong>Personal Info &amp; Identity</strong></td>
+                  <td><span class="status-badge">Not Collected</span></td>
+                  <td>No accounts, login credentials, names, or contact lists are requested or collected.</td>
+                </tr>
+                <tr>
+                  <td><strong>Location &amp; GPS</strong></td>
+                  <td><span class="status-badge">Not Collected</span></td>
+                  <td>App never requests device location. Existing GPS EXIF tags can be inspected or stripped locally.</td>
+                </tr>
+                <tr>
+                  <td><strong>App Preferences &amp; History</strong></td>
+                  <td><span class="status-badge">On-Device Only</span></td>
+                  <td>Theme, format/quality/DPI defaults, presets, favorites, and summary history stay locally on device.</td>
+                </tr>
+                <tr>
+                  <td><strong>Analytics &amp; Advertising IDs</strong></td>
+                  <td><span class="status-badge">Not Collected</span></td>
+                  <td>No advertising IDs, telemetry SDKs, or third-party tracking libraries are integrated.</td>
+                </tr>
+              </tbody>
+            </table>
+          </div>
+        </section>
+
+        <!-- 3. Local Storage -->
+        <section class="card" id="local-storage">
+          <div class="section-head">
+            <span class="section-num">3</span>
+            <h2>Data Stored Locally on Your Device</h2>
+          </div>
+          <p>
+            To deliver a fast, customizable workflow, ImgSizing stores only lightweight application data inside your device's private app storage:
+          </p>
+          <ul>
+            <li><strong>Preferences (Android DataStore):</strong> Theme selection (System, Light, or Dark), default export format, default encoding quality, default print DPI, optional SAF export folder URI and display label, EXIF-stripping preference, and auto-clean cache toggle.</li>
+            <li><strong>Workspace Records (Room SQLite Database):</strong> Processing history summaries (such as tool name, dimensions, file sizes, and timestamps), custom user presets, and favorite tools. <em>Original image binaries are never copied into this database.</em></li>
+            <li><strong>Temporary Processing Cache:</strong> Short-lived preview and export files used while editing or sharing images. Files older than 24 hours are automatically removed on launch when auto-clean is enabled, and you can manually clear the cache at any time.</li>
+            <li><strong>Android System Backup:</strong> Standard Android backup rules (<code>android:allowBackup="true"</code>) are enabled at the platform level. If you enable Google device backup in your Android settings, Android may back up private app preferences and database files under your own Google account's encrypted backup controls.</li>
+          </ul>
+        </section>
+
+        <!-- 4. Permissions & Storage Access -->
+        <section class="card" id="permissions">
+          <div class="section-head">
+            <span class="section-num">4</span>
+            <h2>Permissions &amp; Storage Access</h2>
+          </div>
+          <p>
+            ImgSizing follows the principle of least privilege. It does <strong>not</strong> declare dangerous broad storage or hardware permissions in its Android manifest:
+          </p>
+          <div class="info-grid">
+            <div class="info-tile">
+              <div class="info-tile-label">Not Requested</div>
+              <div class="info-tile-value">No <code>READ_MEDIA_IMAGES</code>, <code>READ_EXTERNAL_STORAGE</code>, or <code>MANAGE_EXTERNAL_STORAGE</code></div>
+            </div>
+            <div class="info-tile">
+              <div class="info-tile-label">Not Requested</div>
+              <div class="info-tile-value">No <code>CAMERA</code>, <code>RECORD_AUDIO</code>, <code>ACCESS_FINE_LOCATION</code>, or <code>CONTACTS</code></div>
+            </div>
+            <div class="info-tile">
+              <div class="info-tile-label">Image Selection</div>
+              <div class="info-tile-value">Zero-permission Android Photo Picker (grants access only to chosen items)</div>
+            </div>
+            <div class="info-tile">
+              <div class="info-tile-label">Exports &amp; Folders</div>
+              <div class="info-tile-value">MediaStore Gallery saves &amp; optional Storage Access Framework (SAF) folder picker</div>
+            </div>
+          </div>
+          <p style="margin-top: 12px;">
+            Processed files are saved safely as new files via <strong>MediaStore</strong> (e.g., <code>Pictures/ImageStudio</code>) or into a folder you explicitly pick using the Storage Access Framework. Your original photos are never overwritten.
+          </p>
+        </section>
+
+        <!-- 5. Sharing & External Links -->
+        <section class="card" id="external-actions">
+          <div class="section-head">
+            <span class="section-num">5</span>
+            <h2>Sharing, External Links &amp; User-Initiated Actions</h2>
+          </div>
+          <p>
+            Certain optional buttons inside ImgSizing hand off actions to external apps on your device only when you explicitly tap them:
+          </p>
+          <ul>
+            <li><strong>Share Images:</strong> Uses a scoped, non-exported <code>FileProvider</code> (<code>com.aistudio.imagestudio.mrvkpx.fileprovider</code>) to grant temporary read-only URI permission to the app you choose inside the Android Share Sheet.</li>
+            <li><strong>Rate on Google Play &amp; Share App:</strong> Opens the Google Play Store listing or standard Android share sheet with the Play Store URL. Any interaction with Google Play is governed by Google's Privacy Policy.</li>
+            <li><strong>Copy App Link:</strong> Copies the Play Store link to your device clipboard using Android's <code>ClipboardManager</code> only when tapped.</li>
+            <li><strong>Send Feedback:</strong> Opens your preferred email app via a <code>mailto:</code> intent with a pre-filled template (app version, Android OS version, and device model). Nothing is sent automatically; you review and choose whether to send the email. If no email app is installed, the template is copied to your clipboard instead.</li>
+          </ul>
+        </section>
+
+        <!-- 6. Retention & Control -->
+        <section class="card" id="retention">
+          <div class="section-head">
+            <span class="section-num">6</span>
+            <h2>Data Retention &amp; Your Controls</h2>
+          </div>
+          <p>
+            Because all app data resides locally on your device, you remain in complete control at all times. You can:
+          </p>
+          <ul>
+            <li><strong>Clear History &amp; Presets:</strong> Delete individual recent entries, clear processing history, or remove custom presets directly within the app.</li>
+            <li><strong>Clear Cache:</strong> Use <em>Settings → Storage &amp; Data → Clear Cache</em> to immediately delete temporary processing files.</li>
+            <li><strong>Reset Preferences &amp; Folder Access:</strong> Restore theme, format, quality, DPI, and default save destination inside Settings, or revoke folder permissions through Android System Settings.</li>
+            <li><strong>Delete All App Data:</strong> Clearing storage for ImgSizing in Android App Settings or uninstalling the app permanently removes all local preferences, history summaries, custom presets, and cached files.</li>
+          </ul>
+        </section>
+
+        <!-- 7. Security & Honest Guarantees -->
+        <section class="card" id="security">
+          <div class="section-head">
+            <span class="section-num">7</span>
+            <h2>Security &amp; Processing Guarantees</h2>
+          </div>
+          <p>
+            Processing photos locally eliminates server-side data breaches and third-party image retention risks. We also strive for full transparency regarding what our local tools do:
+          </p>
+          <ul>
+            <li><strong>Metadata &amp; GPS Stripping:</strong> Removing EXIF or GPS tags exports a new re-encoded copy without overwriting your source photo.</li>
+            <li><strong>DPI Metadata Updates:</strong> Adjusting DPI modifies file metadata headers without altering pixel dimensions.</li>
+            <li><strong>Target File Size Compression:</strong> Uses iterative compression and optional downscaling to approach your requested KB/MB limit; exact byte sizes depend on image complexity and format.</li>
+            <li><strong>Upsizing &amp; Document Photos:</strong> Upscaling uses standard bilinear interpolation without inventing synthetic detail. Passport and ID presets follow common print dimensions, though official authority acceptance should always be verified against current government rules.</li>
+          </ul>
+        </section>
+
+        <!-- 8. Children's Privacy -->
+        <section class="card" id="children">
+          <div class="section-head">
+            <span class="section-num">8</span>
+            <h2>Children's Privacy</h2>
+          </div>
+          <p>
+            ImgSizing is a general-purpose image utility and does not knowingly collect personal information from children under the age of 13 (or the applicable age of digital consent in your jurisdiction). Because the app operates offline without accounts, remote servers, or data collection, no child's personal data is gathered or stored by Dealysoft.
+          </p>
+        </section>
+
+        <!-- 9. Changes & Third-Party Services -->
+        <section class="card" id="updates">
+          <div class="section-head">
+            <span class="section-num">9</span>
+            <h2>Future Services &amp; Policy Updates</h2>
+          </div>
+          <p>
+            If future versions of ImgSizing introduce optional cloud features, analytics, crash reporting, or advertising services, we will update this Privacy Policy before or upon release to clearly describe what data those services process, how consent is handled, and how users can opt out.
+          </p>
+          <p>
+            The effective date at the top of this page reflects the latest revision. Continued use of the app after updates constitutes acceptance of the revised policy.
+          </p>
+        </section>
+
+        <!-- 10. Contact -->
+        <section class="card" id="contact">
+          <div class="section-head">
+            <span class="section-num">10</span>
+            <h2>Contact Us</h2>
+          </div>
+          <p>
+            If you have any questions, privacy inquiries, or feedback regarding ImgSizing or this Privacy Policy, please reach out to <strong>Dealysoft</strong>:
+          </p>
+          <div class="contact-box">
+            <div>
+              <div style="font-size: 0.78rem; font-weight: 700; text-transform: uppercase; letter-spacing: 0.06em; color: var(--text-muted);">Developer Support</div>
+              <div style="font-size: 1rem; font-weight: 700; margin-top: 2px;">Dealysoft — ImgSizing</div>
+              <div style="font-size: 0.9rem; color: var(--text-secondary); margin-top: 2px;">
+                <a href="mailto:imranshikderet@gmail.com">imranshikderet@gmail.com</a>
+              </div>
+            </div>
+            <a class="cta-btn" href="mailto:imranshikderet@gmail.com?subject=ImgSizing%20Privacy%20Policy%20Inquiry">
+              Email Support
+              <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round">
+                <line x1="5" y1="12" x2="19" y2="12"></line>
+                <polyline points="12 5 19 12 12 19"></polyline>
+              </svg>
+            </a>
+          </div>
+        </section>
+
+      </div>
+    </div>
+
+    <footer>
+      <div>&copy; <span id="year">2026</span> <strong>Dealysoft</strong>. All rights reserved.</div>
+      <div><strong>ImgSizing</strong> &middot; Version 1.0.0 &middot; Effective December 31, 2026</div>
+    </footer>
+
+  </main>
+
+  <script>
+    (function () {
+      const root = document.documentElement;
+      const toggleBtn = document.getElementById("themeToggle");
+      const themeLabel = document.getElementById("themeLabel");
+      const themeIcon = document.getElementById("themeIcon");
+      const storageKey = "imgsizing-policy-theme";
+
+      const sunPath =
+        '<circle cx="12" cy="12" r="5"></circle>' +
+        '<line x1="12" y1="1" x2="12" y2="3"></line>' +
+        '<line x1="12" y1="21" x2="12" y2="23"></line>' +
+        '<line x1="4.22" y1="4.22" x2="5.64" y2="5.64"></line>' +
+        '<line x1="18.36" y1="18.36" x2="19.78" y2="19.78"></line>' +
+        '<line x1="1" y1="12" x2="3" y2="12"></line>' +
+        '<line x1="21" y1="12" x2="23" y2="12"></line>' +
+        '<line x1="4.22" y1="19.78" x2="5.64" y2="18.36"></line>' +
+        '<line x1="18.36" y1="5.64" x2="19.78" y2="4.22"></line>';
+
+      const moonPath =
+        '<path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79z"></path>';
+
+      function applyTheme(theme) {
+        root.setAttribute("data-theme", theme);
+        const isDark = theme === "dark";
+        themeIcon.innerHTML = isDark ? sunPath : moonPath;
+        themeLabel.textContent = isDark ? "Light" : "Dark";
+      }
+
+      const saved = localStorage.getItem(storageKey);
+      const prefersDark = window.matchMedia && window.matchMedia("(prefers-color-scheme: dark)").matches;
+      applyTheme(saved || (prefersDark ? "dark" : "light"));
+
+      toggleBtn.addEventListener("click", function () {
+        const next = root.getAttribute("data-theme") === "dark" ? "light" : "dark";
+        localStorage.setItem(storageKey, next);
+        applyTheme(next);
+      });
+
+      // Highlight active Table of Contents section on scroll
+      const links = Array.from(document.querySelectorAll(".toc-link"));
+      const sections = links
+        .map(function (link) { return document.querySelector(link.getAttribute("href")); })
+        .filter(Boolean);
+
+      if ("IntersectionObserver" in window && sections.length) {
+        const observer = new IntersectionObserver(
+          function (entries) {
+            entries.forEach(function (entry) {
+              if (entry.isIntersecting) {
+                links.forEach(function (l) { l.classList.remove("active"); });
+                const match = document.querySelector('.toc-link[href="#' + entry.target.id + '"]');
+                if (match) match.classList.add("active");
+              }
+            });
+          },
+          { rootMargin: "-20% 0px -70% 0px" }
+        );
+        sections.forEach(function (sec) { observer.observe(sec); });
+      }
+
+      const yearEl = document.getElementById("year");
+      if (yearEl) {
+        yearEl.textContent = String(Math.max(2026, new Date().getFullYear()));
+      }
+    })();
+  </script>
+</body>
+</html>
